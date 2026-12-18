@@ -1,0 +1,12 @@
+{
+  "gui_qrcode": {
+    "arc": true,
+    "out": "tests/conformance/gui_qrcode.out",
+    "src": "tests/conformance/gui_qrcode.zan"
+  },
+  "gui_qrcode_png": {
+    "arc": true,
+    "out": "tests/conformance/gui_qrcode_png.out",
+    "src": "tests/conformance/gui_qrcode_png.zan"
+  }
+}
