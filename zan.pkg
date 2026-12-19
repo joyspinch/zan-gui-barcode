@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "QR/Barcode UI widgets for Zan.Gui"
 author = "Zan Team"
 license = "MIT"
-capabilities = ["Clipboard", "File", "Native", "Process", "Registry"]
+capabilities = ["File", "Native"]
 
 [dependencies]
 Zan.Barcode = { version = "^1.0.0", source = "github:joyspinch/zan-barcode#main" }
