@@ -3,7 +3,7 @@ namespace_root = "Zan.Gui.Barcode"
 version = "1.0.0"
 description = "QR/Barcode UI widgets for Zan.Gui"
 author = "Zan Team"
-license = "MIT"
+license = "LicenseRef-Zan-MIT-Custom"
 capabilities = ["File", "Native"]
 
 [dependencies]
