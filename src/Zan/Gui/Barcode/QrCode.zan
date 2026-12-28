@@ -7,7 +7,7 @@ using Zan.Gui;
 
 namespace Zan.Gui.Barcode;
 
-// 二维码自绘控件（Zan.Gui v2 CustomWidget 实现）：
+// 二维码自绘控件（Zan.Gui CustomWidget 实现）：
 // 完整保留 L/M/Q/H 纠错等级、自定义前/背景色、静区边距、中心 Logo 徽标、
 // 矩阵缓存、SVG 导出、PNG 字节/文件导出与 HiDPI 自适应缩放。
 public class QrCode : CustomWidget {
