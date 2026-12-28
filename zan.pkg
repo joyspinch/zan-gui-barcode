@@ -1,7 +1,7 @@
 name = "Zan.Gui.Barcode"
 namespace_root = "Zan.Gui.Barcode"
-version = "1.0.0"
-description = "QR/Barcode UI widgets for Zan.Gui"
+version = "2.0.0"
+description = "QR/Barcode UI widgets for Zan.Gui v2"
 author = "Zan Team"
 license = "LicenseRef-Zan-MIT-Custom"
 capabilities = ["File", "Native"]
@@ -9,4 +9,4 @@ capabilities = ["File", "Native"]
 [dependencies]
 Zan.Barcode = { version = "^1.0.0", source = "github:joyspinch/zan-barcode#main" }
 Zan.Drawing = { version = "^1.0.0", source = "github:joyspinch/zan-drawing#main" }
-Zan.Gui = { version = "^1.0.0", source = "github:joyspinch/zan-gui#main" }
+Zan.Gui = { version = "^2.0.0", source = "github:joyspinch/zan-gui#main" }
