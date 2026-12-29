@@ -5,7 +5,6 @@ using Zan.Barcode;
 using Zan.Drawing.Imaging;
 using Zan.Gui;
 using Zan.Gui.Barcode;
-using Zan.Gui.Widget;
 
 namespace Conf;
 
