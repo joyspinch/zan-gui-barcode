@@ -40,7 +40,7 @@ public class QrCode : CustomWidget {
     }
 
     private int S(int dp, int scale) {
-        return dp * scale / 100;
+        return PixelGrid.Scale(dp, scale);
     }
 
     public override int MeasureHeight(int maxWidthPx, int scale) {
@@ -92,9 +92,10 @@ public class QrCode : CustomWidget {
                 int lx = ox + (drawSide - back) / 2;
                 int ly = oy + (drawSide - back) / 2;
                 int rad = this.S(4, s);
+                int pad = this.S(2, s);
                 ctx.FillRoundRect(lx, ly, back, back, rad, light);
                 ctx.BorderRoundRect(lx, ly, back, back, rad, dark);
-                ctx.DrawText(lx + 2, ly + 2, back - 4, back - 4, this.Logo, dark, this.S(10, s), true, true);
+                ctx.DrawText(lx + pad, ly + pad, back - pad * 2, back - pad * 2, this.Logo, dark, theme.ScaleFontPx(10, s), true, true);
             }
         }
     }
